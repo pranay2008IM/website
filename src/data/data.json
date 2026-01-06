@@ -1,0 +1,50 @@
+[
+  {
+    "url": "/images/keypad.jpg",
+    "size": "half",
+    "alt": "Keypad",
+    "overlayText": "keypad lofree"
+  },
+  {
+    "url": "/images/lenovo27.jpg",
+    "size": "half",
+    "alt": "Lenovo 27 Monitor",
+    "overlayText": "LENOVO"
+  },
+  {
+    "url": "/images/lofreekeyboard.jpg",
+    "size": "half",
+    "alt": "Lofree Keyboard",
+    "overlayText": "Lofree Keyboard"
+  },
+  {
+    "url": "/images/microsoft.jpg",
+    "size": "half",
+    "alt": "Microsoft Device",
+    "overlayText": "Microsoft"
+  },
+  {
+    "url": "/images/redminote13.jpg",
+    "size": "half",
+    "alt": "Redmi Note 13",
+    "overlayText": "Redmi Note"
+  },
+  {
+    "url": "/images/lenovo27mq.png",
+    "size": "half",
+    "alt": "Lenovo 27MQ",
+    "overlayText": "LENOVO"
+  },
+  {
+    "url": "/images/tv.jpg",
+    "size": "half",
+    "alt": "Television",
+    "overlayText": "SONY"
+  },
+  {
+    "url": "/images/zephyruslaptop.png",
+    "size": "half",
+    "alt": "ASUS Zephyrus Laptop",
+    "overlayText": "ASUS"
+  }
+]
